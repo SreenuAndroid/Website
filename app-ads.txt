@@ -666,3 +666,4 @@ zetaglobal.com, 815, RESELLER
 zmaticoo.com, 114490, RESELLER
 zmaticoo.com, 5135224, RESELLER
 zmaticoo.com, 5135302, RESELLER
+zoomd.com, 88478941, RESELLER
