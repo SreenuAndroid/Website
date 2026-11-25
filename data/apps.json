@@ -369,7 +369,7 @@
     "title": "Telugu Devotional Songs",
     "description": "Listen to Telugu devotional songs and bhajans.",
     "icon": "https://play-lh.googleusercontent.com/oOu-1fker6FHRV4Sk01dK8TCLnpBPRs3F9p-KTXGIbYy-pzuJBowqzIloKO6OOp4Qy0mBJmkSiDfPTUsfHEnKg=w480-h960-rw",
-    "link": "https://play.google.com/store/apps/details?id=devotional.songs.app"
+    "link": "apps/devotional-songs-telugu/"
   },
   {
     "title": "Text to Voice - TTS Converter",
@@ -490,6 +490,12 @@
     "description": "High-quality voice recording tool.",
     "icon": "https://play-lh.googleusercontent.com/wK07XFyp0xy8hbl3r-6n0a9Gmn8WZgWiv5Vbvg1T8ovHe7kTf_LtuxhZACyJbxszy6IYURJHWdxxYMNUQc8nqg=w480-h960-rw",
     "link": "https://play.google.com/store/apps/details?id=voice.recorder.app.latest"
+  },
+  {
+    "title": "Water Sort Puzzle: Color Sort",
+    "description": "Sort colored water into bottles in this relaxing puzzle game.",
+    "icon": "https://play-lh.googleusercontent.com/hd5TL0l5okxdcGXM8MDJnsmljikyO2umu5JuvRBZvFNq972fTUZCmI9KoQLfW1GV5zFxf0-TSU6pi0Ox-scG2aU=w480-h960-rw",
+    "link": "https://play.google.com/store/apps/details?id=water.sort.puzzle.app"
   },
   {
     "title": "WAV to MP3 Converter",
