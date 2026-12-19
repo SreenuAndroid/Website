@@ -366,6 +366,7 @@ admanmedia.com, 2242, RESELLER
 
 # Vungle (Liftoff Monetize)
 vungle.com, 6aec92c8a315ae46c89a5312, DIRECT, c107d686becd2d77
+liftoff.ai, 6aec92c8a315ae46c89a5312, DIRECT, c107d686becd2d77
 33across.com, 001Pg0000197KcKIAU, RESELLER, bbea06d9c4d2853c
 contextweb.com, 562852, RESELLER, 89ff185a4c4e857c
 adagio.io, 1522, RESELLER
